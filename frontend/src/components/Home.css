@@ -1,0 +1,266 @@
+/* =========================================
+   HealthCare - Homepage Hero Section
+========================================= */
+
+.hero {
+  width: 100%;
+  min-height: 620px;
+  padding: 65px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 55px;
+  background: #f0fafa;
+  overflow: hidden;
+}
+
+/* Hero Text */
+
+.hero-content {
+  flex: 0 1 43%;
+  max-width: 520px;
+  min-width: 0;
+}
+
+.hero-tag {
+  display: inline-block;
+  color: #087f8c;
+  background: #d9f3f2;
+  padding: 9px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.hero-content h1 {
+  color: #123b5d;
+  font-size: clamp(38px, 4vw, 56px);
+  line-height: 1.15;
+  font-weight: 700;
+  margin: 0 0 22px;
+  letter-spacing: -1px;
+}
+
+.hero-content h1 span {
+  color: #0b9eaa;
+}
+
+.hero-content p {
+  color: #526779;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 500px;
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 11px 20px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.primary-btn {
+  background: #087f8c;
+  color: #ffffff;
+  border: 2px solid #087f8c;
+}
+
+.primary-btn:hover {
+  background: #066b76;
+  border-color: #066b76;
+  transform: translateY(-2px);
+}
+
+.secondary-btn {
+  background: #ffffff;
+  color: #087f8c;
+  border: 2px solid #087f8c;
+}
+
+.secondary-btn:hover {
+  background: #d9f3f2;
+  transform: translateY(-2px);
+}
+
+/* Hero Features */
+
+.hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 42px;
+}
+
+.hero-features div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hero-features strong {
+  color: #123b5d;
+  font-size: 13px;
+}
+
+.hero-features span {
+  color: #718096;
+  font-size: 12px;
+}
+
+/* Hero Image Gallery */
+
+.hero-image-gallery {
+  flex: 0 1 54%;
+  width: 100%;
+  max-width: 620px;
+  min-width: 0;
+  height: 430px;
+
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.hero-image-gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(18, 59, 93, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.hero-image-gallery img:hover {
+  transform: scale(1.02);
+}
+
+.main-medical-image {
+  grid-column: 1;
+  grid-row: 1 / 3;
+}
+
+.small-medical-image {
+  grid-column: 2;
+}
+
+/* Loading and Error */
+
+.hero-loading,
+.hero-error {
+  width: 100%;
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background: #f0fafa;
+  color: #123b5d;
+  text-align: center;
+}
+
+/* =========================================
+   Tablet Responsive
+========================================= */
+
+@media (max-width: 900px) {
+  .hero {
+    min-height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 55px 6%;
+  }
+
+  .hero-content {
+    flex: 1;
+    max-width: 650px;
+  }
+
+  .hero-content h1 {
+    font-size: 44px;
+  }
+
+  .hero-image-gallery {
+    flex: 1;
+    width: 100%;
+    max-width: 650px;
+    height: 400px;
+    align-self: center;
+  }
+}
+
+/* =========================================
+   Mobile Responsive
+========================================= */
+
+@media (max-width: 550px) {
+  .hero {
+    padding: 42px 5%;
+    gap: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    gap: 10px;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .hero-features {
+    gap: 18px;
+    margin-top: 30px;
+  }
+
+  .hero-image-gallery {
+    height: 300px;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 9px;
+  }
+
+  .hero-image-gallery img {
+    border-radius: 9px;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-content h1 {
+    font-size: 31px;
+  }
+
+  .hero-image-gallery {
+    height: 250px;
+  }
+}

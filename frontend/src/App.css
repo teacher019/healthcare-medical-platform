@@ -1,0 +1,136 @@
+/* =================================
+   HealthCare - Application Styles
+================================= */
+
+/* Placeholder Pages */
+
+.placeholder-page {
+  width: 100%;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 7%;
+  background: #f4f9fb;
+  text-align: center;
+}
+
+.placeholder-content {
+  width: 100%;
+  max-width: 650px;
+}
+
+.placeholder-content span {
+  color: #0b9eaa;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+}
+
+.placeholder-content h1 {
+  color: #123b5d;
+  font-size: 38px;
+  margin: 20px 0;
+}
+
+.placeholder-content p {
+  color: #526779;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Login Page */
+
+.login-container {
+  width: 100%;
+  min-height: 65vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+  background: #f4f9fb;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(18, 59, 93, 0.10);
+}
+
+.login-form h2 {
+  text-align: center;
+  color: #123b5d;
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+.login-form label {
+  display: block;
+  margin: 14px 0 6px;
+  color: #123b5d;
+  font-weight: 600;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d6e1e8;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+  background: #ffffff;
+  color: #123b5d;
+}
+
+.login-form input:focus {
+  border-color: #0b9eaa;
+  box-shadow: 0 0 0 3px rgba(11, 158, 170, 0.12);
+}
+
+.login-form button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 22px;
+  border: none;
+  border-radius: 7px;
+  background: #0b9eaa;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.login-form button:hover {
+  background: #087f8c;
+}
+
+.login-form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-error {
+  color: #d62828;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 550px) {
+  .placeholder-page {
+    min-height: 400px;
+    padding: 45px 5%;
+  }
+
+  .placeholder-content h1 {
+    font-size: 30px;
+  }
+
+  .login-form {
+    padding: 25px 20px;
+  }
+}

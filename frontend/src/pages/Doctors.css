@@ -1,0 +1,254 @@
+/* =====================================
+   HealthCare - Professional Doctors Page
+===================================== */
+
+.doctors-page {
+  width: 100%;
+  min-height: 650px;
+  padding: 70px 7%;
+  background: #f4f9fb;
+}
+
+/* Page Header */
+
+.doctors-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.doctors-header span {
+  display: inline-block;
+  color: #0b9eaa;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.doctors-header h1 {
+  color: #123b5d;
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.doctors-header p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Doctors Grid */
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 340px));
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+}
+
+/* Doctor Card */
+
+.doctor-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e5edf1;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 22px rgba(18, 59, 93, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(18, 59, 93, 0.13);
+}
+
+/* Doctor Image */
+
+.doctor-image {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  background: #e2f2f4;
+}
+
+.doctor-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.4s ease;
+}
+
+.doctor-card:hover .doctor-image img {
+  transform: scale(1.04);
+}
+
+.doctor-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #087f8c;
+  font-size: 25px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #e2f2f4, #f0fafa);
+}
+
+/* Doctor Information */
+
+.doctor-info {
+  padding: 25px 22px;
+  text-align: center;
+}
+
+.verified-label {
+  display: inline-block;
+  padding: 6px 13px;
+  border-radius: 30px;
+  background: #e5f7f2;
+  color: #087f5b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.doctor-info h2 {
+  color: #123b5d;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 14px 0 6px;
+}
+
+.doctor-info p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.doctor-info .doctor-specialization {
+  color: #0b9eaa;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.doctor-fee {
+  margin: 20px 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f0fafa;
+  color: #123b5d;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* Action Buttons */
+
+.doctor-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.doctor-actions a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 14px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.doctor-view-btn {
+  color: #123b5d;
+  background: #e8f4f7;
+  border: 1px solid #d5e9ed;
+}
+
+.doctor-view-btn:hover {
+  background: #d6ebef;
+}
+
+.doctor-book-btn {
+  color: #ffffff;
+  background: #0b9eaa;
+  border: 1px solid #0b9eaa;
+}
+
+.doctor-book-btn:hover {
+  background: #087f8c;
+  border-color: #087f8c;
+}
+
+/* Loading and Error */
+
+.doctors-message {
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  color: #123b5d;
+  font-size: 17px;
+  text-align: center;
+}
+
+.doctors-error {
+  color: #c0392b;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .doctors-page {
+    padding: 55px 5%;
+  }
+
+  .doctors-header h1 {
+    font-size: 32px;
+  }
+
+  .doctors-grid {
+    gap: 22px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .doctors-page {
+    padding: 40px 5%;
+  }
+
+  .doctors-header {
+    margin-bottom: 32px;
+  }
+
+  .doctors-header h1 {
+    font-size: 28px;
+  }
+
+  .doctors-header p {
+    font-size: 14px;
+  }
+
+  .doctors-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .doctor-image {
+    height: 220px;
+  }
+
+  .doctor-info {
+    padding: 22px 18px;
+  }
+}
