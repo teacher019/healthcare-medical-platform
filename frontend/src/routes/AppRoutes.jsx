@@ -9,6 +9,7 @@ import DoctorProfile from "../pages/DoctorProfile";
 import Appointment from "../pages/Appointment";
 import CheckStatus from "../pages/CheckStatus";
 import DoctorDashboard from "../pages/DoctorDashboard";
+import PatientDashboard from "../pages/PatientDashboard";
 
 function AppRoutes() {
   return (
@@ -30,6 +31,10 @@ function AppRoutes() {
       <Route
         path="/doctor-dashboard"
         element={<DoctorDashboard />}
+      />
+      <Route
+        path="/patient-dashboard"
+        element={<PatientDashboard />}
       />
     </Routes>
   );

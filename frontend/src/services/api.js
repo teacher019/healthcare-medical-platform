@@ -187,6 +187,22 @@ export async function getDoctorDashboard() {
   return data;
 }
 
+export async function getPatientAppointments() {
+  const response = await authenticatedFetch(
+    "/api/appointments/"
+  );
+
+  const data = await response.json();
+
+  if (!response.ok) {
+    throw new Error(
+      data.detail || "Could not load patient appointments"
+    );
+  }
+
+  return data;
+}
+
 export async function updateAppointmentStatus(appointmentId, action) {
   const response = await authenticatedFetch(
     `/api/appointments/${appointmentId}/${action}/`,

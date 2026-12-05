@@ -1,0 +1,182 @@
+.patient-dashboard {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 25px;
+  color: #1e293b;
+}
+
+.patient-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.patient-dashboard-header h1 {
+  font-size: 30px;
+  color: #123b5d;
+  margin-bottom: 8px;
+}
+
+.patient-dashboard-header p {
+  color: #64748b;
+}
+
+.book-appointment-btn {
+  background: #0d9488;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.book-appointment-btn:hover {
+  background: #0f766e;
+}
+
+.patient-dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 40px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-card h3 {
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.dashboard-card h2 {
+  font-size: 32px;
+  color: #0d9488;
+  margin-bottom: 8px;
+}
+
+.dashboard-card p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.patient-section {
+  margin-bottom: 35px;
+}
+
+.patient-section h2 {
+  font-size: 22px;
+  color: #123b5d;
+  margin-bottom: 18px;
+}
+
+.patient-appointment-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.patient-appointment-card,
+.patient-profile-card {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.patient-appointment-card h3 {
+  color: #0d9488;
+  margin-bottom: 15px;
+}
+
+.patient-appointment-card p,
+.patient-profile-card p {
+  margin-bottom: 10px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.patient-profile-card {
+  max-width: 600px;
+}
+
+.status-badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status-badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.confirmed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.completed {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.status-badge.rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status-badge.cancelled {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.patient-status-link {
+  margin: 25px 0;
+}
+
+.patient-status-link a {
+  color: #0d9488;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.patient-status-link a:hover {
+  text-decoration: underline;
+}
+
+.error-message {
+  color: #dc2626;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .patient-dashboard {
+    padding: 15px;
+  }
+
+  .patient-dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .patient-dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .patient-appointment-list {
+    grid-template-columns: 1fr;
+  }
+}

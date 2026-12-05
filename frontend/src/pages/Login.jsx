@@ -22,9 +22,11 @@ function Login() {
 
       if (user.role === "DOCTOR") {
         navigate("/doctor-dashboard");
+      } else if (user.role === "PATIENT") {
+        navigate("/patient-dashboard");
       } else {
         navigate("/");
-    }
+      }
     } catch (err) {
       setError(err.message)
     } finally {
